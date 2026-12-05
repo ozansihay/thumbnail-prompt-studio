@@ -1,0 +1,12 @@
+{
+  "name": "ozansihay",
+  "owner": { "name": "Ozan Sihay", "url": "https://youtube.com/ozansihay" },
+  "plugins": [
+    {
+      "name": "thumbnail-prompt-studio",
+      "source": "./",
+      "description": "YouTube kapağı stüdyosu (Ozan Sihay): niş okuması, tetikleyici bazlı kapaklar, prompt ya da direkt üretim.",
+      "version": "3.0.0"
+    }
+  ]
+}
