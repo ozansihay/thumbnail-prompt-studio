@@ -1,0 +1,10 @@
+{
+  "name": "thumbnail-prompt-studio",
+  "version": "3.0.0",
+  "description": "YouTube kapağı stüdyosu: kolay seçenekli sorular, niş okuması, tetikleyici bazlı 1/3/5 kapak, yüz kimliği kilidi, prompt ya da direkt üretim. Hazırlayan Ozan Sihay.",
+  "author": { "name": "Ozan Sihay", "url": "https://youtube.com/ozansihay" },
+  "homepage": "https://github.com/ozansihay/thumbnail-prompt-studio",
+  "repository": "https://github.com/ozansihay/thumbnail-prompt-studio",
+  "license": "CC-BY-4.0",
+  "keywords": ["youtube", "thumbnail", "kapak", "nano-banana", "gpt-image", "prompt"]
+}
